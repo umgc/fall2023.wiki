@@ -15,7 +15,7 @@ This command checks your environment and displays a report of the status of your
 3. Run "`flutter doctor`" to confirm that the Flutter SDK has located your installation of Android Studio.
 If Flutter cannot locate it, run `flutter config --android-studio-dir=<directory>` to set the directory that Android Studio is installed to.
 
-#Set up your Android device
+# Set up your Android device
 To prepare to run and test your Flutter app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
 
 1. Enable **Developer options** and **USB debugging** on your device.
