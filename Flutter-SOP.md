@@ -1,8 +1,10 @@
-To get started with Flutter, follow the installation steps at this link: https://docs.flutter.dev/get-started/install
+To get started with Flutter, follow the detailed installation for Windows OS provided in this wiki here.
 
 # Get the Flutter SDK
-A detailed installation for Windows OS is provided in this wiki here.
-1. Download the Flutter SDK, and extract the .zip file to a desired installation location (avoid the `C:\Program Files` directory; prefer `%USERPROFILE\flutter`).
+
+1. Download the [Flutter SDK](https://storage.googleapis.com/flutter_infra_release/releases/stable/windows/flutter_windows_3.13.1-stable.zip)
+For other release channels, and older builds, check out the [SDK archive](https://docs.flutter.dev/release/archive).
+2. Extract the .zip file to a desired installation location (avoid the `C:\Program Files` directory; prefer `%USERPROFILE\flutter`).
 2. Update the `PATH` environmental variable to run Flutter commands from the Windows console. (append "`;flutter\bin`" to the `%PATH%` environmental variable).
 3. Run "`flutter doctor`" from the console window to see if there are any platform dependencies needed to complete setup
 This command checks your environment and displays a report of the status of your Flutter installation. Check the output carefully for other software you might need to install or further tasks to perform. Once you have installed any missing dependencies, you can run the flutter doctor command again to verify that you’ve set everything up correctly.
@@ -16,9 +18,9 @@ If Flutter cannot locate it, run `flutter config --android-studio-dir=<directory
 #Set up your Android device
 To prepare to run and test your Flutter app on an Android device, you need an Android device running Android 4.1 (API level 16) or higher.
 
-1. Enable Developer options and USB debugging on your device.
+1. Enable **Developer options** and **USB debugging** on your device.
 Detailed instructions are available in the [Android documentation](https://developer.android.com/studio/debug/dev-options).
-2. [Optional] To leverage wireless debugging, enable Wireless debugging on your device.
+2. [Optional] To leverage wireless debugging, enable **Wireless debugging** on your device.
 Detailed instructions are available in the [Android documentation](https://developer.android.com/studio/run/device#wireless).
 3. **Windows-only**: Install the [Google USB Driver](https://developer.android.com/studio/run/win-usb).
 4. Using a USB cable, plug your phone into your computer. If prompted on your device, authorize your computer to access your device.
@@ -28,15 +30,15 @@ Detailed instructions are available in the [Android documentation](https://devel
 To prepare to run and test your Flutter app on the Android emulator, follow these steps:
 
 1.Enable [VM acceleration](https://developer.android.com/studio/run/emulator-acceleration#accel-vm) on your machine.
-2. Launch Android Studio, click the Device Manager icon, and select Create Device under Virtual tab…
-* In older versions of Android Studio, you should instead launch Android Studio > Tools > Android > AVD Manager and select Create Virtual Device…. (The Android submenu is only present when inside an Android project.)
-* If you do not have a project open, you can choose 3-Dot Menu / More Actions > Virtual Device Manager and select Create Device…
-3. Choose a device definition and select Next.
-4. Select one or more system images for the Android versions you want to emulate, and select Next. An x86 or x86_64 image is recommended.
-5. Under Emulated Performance, select Hardware - GLES 2.0 to enable [hardware acceleration](https://developer.android.com/studio/run/emulator-acceleration).
-6. Verify the AVD configuration is correct, and select Finish.
+2. Launch **Android Studio**, click the **Device Manager** icon, and select **Create Device** under **Virtual** tab…
+* In older versions of Android Studio, you should instead launch **Android Studio > Tools > Android > AVD Manager** and select **Create Virtual Device…**. (The **Android** submenu is only present when inside an Android project.)
+* If you do not have a project open, you can choose **3-Dot Menu / More Actions > Virtual Device Manager** and select **Create Device…**
+3. Choose a device definition and select **Next**.
+4. Select one or more system images for the Android versions you want to emulate, and select **Next**. An _x86_ or _x86_64_ image is recommended.
+5. Under Emulated Performance, select **Hardware - GLES 2.0** to enable [hardware acceleration](https://developer.android.com/studio/run/emulator-acceleration).
+6. Verify the AVD configuration is correct, and select **Finish**.
 For details on the above steps, see [Managing AVDs](https://developer.android.com/studio/run/managing-avds).
-7. In Android Virtual Device Manager, click Run in the toolbar. The emulator starts up and displays the default canvas for your selected OS version and device.
+7. In Android Virtual Device Manager, click **Run** in the toolbar. The emulator starts up and displays the default canvas for your selected OS version and device.
 
 # Agree to Android Licenses
 To prepare to run and test your Flutter app on the Android emulator, follow these steps:
