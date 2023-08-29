@@ -80,6 +80,8 @@ To install the latest version of VS Code, follow Microsoft’s instructions: [In
 2. Open a browser and go to the [Flutter extension](https://marketplace.visualstudio.com/items?itemName=Dart-Code.flutter) page on the Visual Studio Marketplace.
 3. Click Install. Installing the Flutter extension also installs the Dart extension.
 
+![image](https://github.com/umgc/fall2023/assets/142551031/68185f05-8adb-4137-a20f-116c72ec98f3)
+
 ## Validate your VS Code setup
 1. Go to **View > Output**.
 You can also press `Control / Command + Shift + U`.
