@@ -9,6 +9,8 @@ For other release channels, and older builds, check out the [SDK archive](https:
 4. Run "`flutter doctor`" from the console window to see if there are any platform dependencies needed to complete setup
 This command checks your environment and displays a report of the status of your Flutter installation. Check the output carefully for other software you might need to install or further tasks to perform. Once you have installed any missing dependencies, you can run the flutter doctor command again to verify that you’ve set everything up correctly.
 
+![image](https://github.com/umgc/fall2023/assets/142551031/be777332-f554-4d12-8693-21f79221cf7b)
+
 # Android setup
 1. Download and install [Android Studio](https://developer.android.com/studio).
 2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Command-line Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.
