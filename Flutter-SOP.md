@@ -5,7 +5,7 @@ To get started with Flutter, follow the detailed installation for Windows OS pro
 1. Download the [Flutter SDK](https://storage.googleapis.com/flutter_infra_release/releases/stable/windows/flutter_windows_3.13.1-stable.zip)
 For other release channels, and older builds, check out the [SDK archive](https://docs.flutter.dev/release/archive).
 2. Extract the .zip file to a desired installation location (avoid the `C:\Program Files` directory; prefer `%USERPROFILE\flutter`). It is about 2GB, so have some space available on the drive of choice.
-3. Update the `PATH` environmental variable to run Flutter commands from the Windows console. (append "`;{installation_location}flutter\bin`" to the `%PATH%` environmental variable).
+3. Update the `PATH` environmental variable to run Flutter commands from the Windows console. (append "`;{installation_location}\flutter\bin`" to the `%PATH%` environmental variable).
 4. Run "`flutter doctor`" from the console window to see if there are any platform dependencies needed to complete setup
 This command checks your environment and displays a report of the status of your Flutter installation. Check the output carefully for other software you might need to install or further tasks to perform. Once you have installed any missing dependencies, you can run the flutter doctor command again to verify that you’ve set everything up correctly.
 
