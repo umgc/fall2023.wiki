@@ -13,8 +13,9 @@ This command checks your environment and displays a report of the status of your
 
 # Android setup
 1. Download and install [Android Studio](https://developer.android.com/studio).
-2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’. This installs the latest Android SDK, Android SDK Command-line Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.
-### Elsewise, open Android Studio, navigate to "SDK Manager".
+2. Start Android Studio, and go through the ‘Android Studio Setup Wizard’.
+This installs the latest Android SDK, Android SDK Command-line Tools, and Android SDK Build-Tools, which are required by Flutter when developing for Android.
+Alternatively, open Android Studio and navigate to "SDK Manager" to manually configure the Android Studio.
 * For latest Android SDK, navigate to **Languages & Frameworks > Android SDK**. In the **SDK Platforms**, select `"Android API 34"`
 * For Android SDK Command-line Tools, **Languages & Frameworks > Android SDK**. in the **SDK Tools**, select `"Android SDK Command-line Tools (latest)"`
 * For Android SDK Build-Tools, **Languages & Frameworks > Android SDK**. in the **SDK Tools**, select `"Android SDK Build-Tools 34"`
