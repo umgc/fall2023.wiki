@@ -58,6 +58,8 @@ Before you can use Flutter, you must agree to the licenses of the Android SDK pl
 2. Review the terms of each license carefully before agreeing to them.
 3. Once you are done agreeing with licenses, run `flutter doctor` again to confirm that you are ready to use Flutter.
 
+![image](https://github.com/umgc/fall2023/assets/142551031/075aa363-4df9-42ec-9c33-3e898f4ef1ac)
+
 # Windows setup 
 Additional requirements for Windows
 
