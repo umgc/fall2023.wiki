@@ -24,4 +24,4 @@ Click on the 3 consecutive dots located on the right of the device.
 
 On the popup Extended Controls window, click on the Microphone tab on the left.
 
-Toggle 'Virtualmicrophone uses host audio input' to enable.
+Toggle 'Virtual microphone uses host audio input' to enable.
