@@ -15,4 +15,6 @@ Follow the summer2023 [instructions](https://github.com/umgc/summer2023/blob/dev
 
 Use `flutter run` to build and run the application for a `device sdk gphone64 x86 64`.
 Once it has compiled (may take 10 mins), the app will be available for testing in the VM.
+
+
 ![image](https://github.com/umgc/fall2023/assets/142551031/2d3c1d99-89c7-41f4-8114-f68f5e3f8e2c)
