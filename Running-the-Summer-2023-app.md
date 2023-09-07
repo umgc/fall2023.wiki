@@ -18,3 +18,10 @@ Once it has compiled (may take 10 mins), the app will be available for testing i
 
 
 ![image](https://github.com/umgc/fall2023/assets/142551031/2d3c1d99-89c7-41f4-8114-f68f5e3f8e2c)
+
+# Enable mic on emulator
+Click on the 3 consecutive dots located on the right of the device.
+
+On the popup Extended Controls window, click on the Microphone tab on the left.
+
+Toggle 'Virtualmicrophone uses host audio input' to enable.
