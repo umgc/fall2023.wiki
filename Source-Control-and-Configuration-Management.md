@@ -49,10 +49,39 @@ Open the Sourcetree application, and click the settings. On a Mac, you would ope
 
 <img width="855" alt="Sourcetree Settings" src="https://github.com/umgc/fall2023/assets/8810545/e50cf783-4766-4c17-b885-fc6e9380fcc6">
 
-Open the Accounts tab, highlighted above. 
+Open the Accounts tab, highlighted above. Follow the next steps to connect Sourcetree with your GitHub account.
+
+1. Click the "Add" button to add a new account.
+
+<img width="890" alt="Add Account" src="https://github.com/umgc/fall2023/assets/8810545/1b83000e-0109-4396-84d1-2d3a3393a90b">
+
+2. Select GitHub from the dropdown list, add your GitHub username, select your public key, and click the "Connect Account" button.
+
+<img width="890" alt="Connect Account" src="https://github.com/umgc/fall2023/assets/8810545/214edf4c-35c4-433b-ae1e-d146cca0f149">
+
+3. This will open a popup in a web browser. Confirm the popup and open the application in Sourcetree.
+
+<img width="514" alt="Open Sourcetree" src="https://github.com/umgc/fall2023/assets/8810545/67648b76-3d97-4ee1-807c-5738bc9d672a">
+
+4. This will redirect you to the Sourcetree account creation form. Click the "Save" button to create your account.
+
+<img width="885" alt="Save Account" src="https://github.com/umgc/fall2023/assets/8810545/a786c335-c5d5-4967-854d-3e513e9d4b2b">
+
+If it was successful, you should see an account similar to the following picture:
+
+<img width="885" alt="Successful Account" src="https://github.com/umgc/fall2023/assets/8810545/0ab1f813-c901-480c-be99-aa9453ca402e">
 
 ## Clone Repository
+
+After setting up your account in GitHub to authenticate with SSH keys, and configuring Sourcetree with your GitHub account, we need to clone the repository. There are several ways to achieve this, but the command line is the simplest way. Perform the following steps from within the folder you want to store the Git repository. **NOTE:** these steps will reference Unix-like commands. If you are using PowerShell, you will have to modify the commands to fit your environment.
+
+```
+mkdir cogniopen
+git clone https://github.com/umgc/fall2023.git cogniopen/
+```
+
 ## Add Repository to Sourcetree
+
 
 # Configuration Management
 
