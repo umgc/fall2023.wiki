@@ -73,15 +73,34 @@ If it was successful, you should see an account similar to the following picture
 
 ## Clone Repository
 
-After setting up your account in GitHub to authenticate with SSH keys, and configuring Sourcetree with your GitHub account, we need to clone the repository. There are several ways to achieve this, but the command line is the simplest way. Perform the following steps from within the folder you want to store the Git repository. **NOTE:** these steps will reference Unix-like commands. If you are using PowerShell, you will have to modify the commands to fit your environment.
+After setting up your account in GitHub to authenticate with SSH keys, and configuring Sourcetree with your GitHub account, we need to clone the repository. There are several ways to achieve this, but the command line is the simplest way. Perform the following steps from within the folder you want to store the Git repository.
+
+**NOTE:** these steps will reference Unix-like commands. If you are using PowerShell, you will have to modify the commands to fit your environment.
 
 ```
 mkdir cogniopen
 git clone https://github.com/umgc/fall2023.git cogniopen/
 ```
 
+If that was successful, proceed to adding the repository to Sourcetree.
+
 ## Add Repository to Sourcetree
 
+1. Open the Sourcetree application, and click the "New" dropdown list.
+
+<img width="476" alt="New Repository" src="https://github.com/umgc/fall2023/assets/8810545/44d3f0d4-b9bc-41da-8299-eb8bec044be8">
+
+2. Select the option "Add Existing Local Repository"
+
+<img width="481" alt="Add Repo" src="https://github.com/umgc/fall2023/assets/8810545/66a6c04c-876f-4476-970c-dc331db4fa83">
+
+3. Select the folder you checked out the repository to in the previous section, and select "Open."
+
+<img width="801" alt="Select Repo" src="https://github.com/umgc/fall2023/assets/8810545/93041d33-721f-4503-a8b2-fa6996c08e5a">
+
+If that was successful, Sourcetree should look like the following picture:
+
+<img width="478" alt="Repo Success" src="https://github.com/umgc/fall2023/assets/8810545/51c36014-d6d7-4456-8475-b02371c96f2b">
 
 # Configuration Management
 
