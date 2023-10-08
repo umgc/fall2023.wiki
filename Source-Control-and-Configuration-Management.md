@@ -107,3 +107,68 @@ If that was successful, Sourcetree should look like the following picture:
 ## Branching Structure
 
 ![Branching Structure](https://github.com/umgc/fall2023/assets/8810545/e7987f7c-1c27-42b3-90b9-f7af1b2edb88)
+
+## Pushing Code
+
+The following series of screenshots will demonstrate creating a feature branch, fetching that branch in Sourcetree, checking it out, making code changes, committing them, seeing those changes in GitHub, and creating a Pull Request.
+
+1. Open GitHub and click the Branches option
+
+<img width="1728" alt="Create Branch" src="https://github.com/umgc/fall2023/assets/8810545/bf0317ad-3ee6-4ad4-bae7-2a1df2bba44f">
+
+2. Click the "New Branch" button
+
+<img width="1728" alt="New Branch" src="https://github.com/umgc/fall2023/assets/8810545/cf47893d-6fd4-473d-aba4-275143215efd">
+
+3. Create a new feature branch following the format of `feature/<new_feature>` and click "Create New Branch."
+
+<img width="1728" alt="Create Branch Button" src="https://github.com/umgc/fall2023/assets/8810545/42712e9b-2aa4-456b-804c-d8fae830a981">
+
+4. Open the Sourcetree application and double click on the repo.
+
+<img width="476" alt="Sourcetree Bookmark" src="https://github.com/umgc/fall2023/assets/8810545/49ffda2b-ac93-4ed7-b27a-7251b5188d2f">
+
+5. Click the "Fetch" button.
+
+<img width="1048" alt="Open Sourcetree Checkout" src="https://github.com/umgc/fall2023/assets/8810545/861f1bd0-bee9-4c7d-9bba-f83dfa551f79">
+
+6. Check the box to fetch all remotes, and click the "Ok" button.
+
+<img width="1048" alt="Fetch" src="https://github.com/umgc/fall2023/assets/8810545/4a95affd-2d82-431c-b2f9-653b5b426012">
+
+7. Scroll down on the left side, and find the new branch created and double click on it.
+
+<img width="1048" alt="Checkout Branch" src="https://github.com/umgc/fall2023/assets/8810545/ae798b0a-ad4c-45e0-b6e3-00936a00d30d">
+
+8. Click the "Checkout" button.
+
+<img width="1048" alt="Checkout Button" src="https://github.com/umgc/fall2023/assets/8810545/8e1fc9a4-4191-4d54-8e7b-764b44621113">
+
+9. Observe that the branch has been checked out.
+
+<img width="1048" alt="Observe Checkout" src="https://github.com/umgc/fall2023/assets/8810545/8dda7b8c-0295-44a0-8adb-438212b51f3f">
+
+10. Make a code change, see that code change is registered in Sourcetree, and commit the code.
+
+<img width="1048" alt="Code Unstaged" src="https://github.com/umgc/fall2023/assets/8810545/94222656-7f0d-4172-99ea-a8f23b07d17f">
+
+<img width="1048" alt="Staging Page" src="https://github.com/umgc/fall2023/assets/8810545/f961e101-1750-46d5-bdda-31e42ec6b390">
+
+<img width="1048" alt="Add Commit" src="https://github.com/umgc/fall2023/assets/8810545/5795c100-c43a-43f2-9523-1b4cfc9f8e10">
+
+11. After committing the code, you will need to push it to GitHub.
+
+<img width="1048" alt="Prepare Push" src="https://github.com/umgc/fall2023/assets/8810545/cfc0b1ca-a491-4025-bace-5e73d1230343">
+
+<img width="1048" alt="Push" src="https://github.com/umgc/fall2023/assets/8810545/c22e32fe-a827-4016-87ae-796f87c2aaa9">
+
+<img width="1048" alt="Post Push" src="https://github.com/umgc/fall2023/assets/8810545/2f458460-2ffb-41cf-b56a-b6d4ffed6911">
+
+12. Open GitHub, view the changes, and create a Pull Request.
+
+<img width="1728" alt="GitHub Notice" src="https://github.com/umgc/fall2023/assets/8810545/bb955f16-adfa-40de-b9e7-f86046293769">
+
+<img width="1728" alt="GitHub Diff" src="https://github.com/umgc/fall2023/assets/8810545/84b0f5f3-c3b3-4a1b-a18d-3f7ab620f0ac">
+
+<img width="1728" alt="Open PR" src="https://github.com/umgc/fall2023/assets/8810545/152fa499-6433-4bd2-ab39-812a1b04147c">
+
