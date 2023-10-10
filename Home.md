@@ -1,1 +1,1 @@
-Welcome to the fall2023 wiki!
+Welcome to the fall2023 wiki! we are the organization behind cogniopen, an app dedicated to helping people cope with dementia.
