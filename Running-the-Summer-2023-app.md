@@ -4,7 +4,12 @@ In Visual Studio Code, connect to the [summer2023 repo](https://github.com/umgc/
 Once the code in your local, you may find you need to run `flutter pub get` to install/update any dependencies.
 
 # Set up the .env file
-You will also need to populate the `.env` file
+In the folder `cogniopenapp` create a file named `.env`.
+Paste the line `OPEN_AI_API_KEY=YOUR-KEY` and replace the text YOUR-KEY with your OpenAI API key.
+**DO NOT** share your API key publicly or upload it to source control such as Git.
+
+Follow the summer2023 [instructions](https://github.com/umgc/summer2023/blob/development/README.md) on getting an OpenAI key.
+
 There is a like that `.env.release` file is in the `/backend_test_utility`
 Rename this `.env.release` to just `.env`
 Copy those contents over to `/talker_mobile_app/.env` file
